@@ -32,42 +32,50 @@ A comprehensive job recommendation web application specifically designed for ret
 - PostgreSQL database
 - Tesseract OCR (for image-based PDF parsing)
 
-### Setup Steps
+Setup Steps
 
-1. **Clone or navigate to the project directory**
-   ```bash
-   cd jobrec
-   ```
+Clone or navigate to the project directory
 
-2. **Install Python dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
+cd jobrec
 
-3. **Configure database**
-   - Ensure PostgreSQL is running
-   - Update `db.env` with your database credentials:
-     ```
-     DB_NAME=Job_rec
-     DB_USER=postgres
-     DB_PASSWORD=your_password
-     DB_HOST=localhost
-     DB_PORT=5432
-     ```
 
-4. **Run database migration**
-   ```bash
-   python database_migration.py
-   ```
-   This will create all necessary tables (users, user_profiles, job_applications, job_views).
+Install Python dependencies
 
-5. **Start the application**
-   ```bash
-   python app.py
-   ```
+pip install -r requirements.txt
 
-6. **Access the application**
-   - Open your browser and navigate to `http://localhost:5000`
+
+Download the sample database
+You can download the pre-configured PostgreSQL database from the link below and import it directly:
+🔗 VetJobs Database (Google Drive)
+
+Configure database
+
+Ensure PostgreSQL is running
+
+Update db.env with your database credentials:
+
+DB_NAME=Job_rec
+DB_USER=postgres
+DB_PASSWORD=your_password
+DB_HOST=localhost
+DB_PORT=5432
+
+
+Run database migration
+
+python database_migration.py
+
+
+This will create all necessary tables (users, user_profiles, job_applications, job_views).
+
+Start the application
+
+python app.py
+
+
+Access the application
+
+Open your browser and navigate to http://localhost:5000
 
 ## Usage
 
@@ -189,4 +197,5 @@ This project is designed for educational and demonstration purposes.
 ## Support
 
 For issues or questions, please check the code comments or create an issue in the repository.
+
 
