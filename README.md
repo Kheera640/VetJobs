@@ -3,55 +3,55 @@ I’ve fixed indentation, code block formatting, and added a clear **database do
 
 ---
 
-````markdown
+
 # 🪖 VetJobs - Job Recommendation Platform for Retired Army Personnel
 
 A comprehensive job recommendation web application specifically designed for **retired military personnel**, featuring **AI-powered job matching**, **resume parsing**, and **career analytics**.
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 🔐 **User Authentication** – Secure registration and login system  
-- 👤 **User Profiles** – Military-specific profile fields (rank, service number, branch, years of service)  
-- 🤖 **AI-Powered Recommendations** – ML-based job matching using TF-IDF and cosine similarity  
-- 📄 **Resume Parser** – Automatic extraction of skills and experience from PDF resumes  
-- 📊 **Analytics Dashboard** – Visual insights into job search progress, applications, and recommendations  
-- 🎯 **Smart Job Matching** – Content-based filtering with match percentage scoring  
-- 📱 **Responsive Design** – Modern, mobile-friendly interface  
+-  **User Authentication** – Secure registration and login system  
+-  **User Profiles** – Military-specific profile fields (rank, service number, branch, years of service)  
+-  **AI-Powered Recommendations** – ML-based job matching using TF-IDF and cosine similarity  
+-  **Resume Parser** – Automatic extraction of skills and experience from PDF resumes  
+-  **Analytics Dashboard** – Visual insights into job search progress, applications, and recommendations  
+-  **Smart Job Matching** – Content-based filtering with match percentage scoring  
+-  **Responsive Design** – Modern, mobile-friendly interface  
 
 ---
 
-## 🧩 Technology Stack
+##  Technology Stack
 
-### ⚙️ Backend
+###  Backend
 - **Flask** – Python web framework  
 - **PostgreSQL** – Database for jobs, users, and profiles  
 - **scikit-learn** – Machine learning for recommendations (TF-IDF, cosine similarity)  
 - **pdfplumber** – PDF parsing for resume extraction  
 
-### 🎨 Frontend
+###  Frontend
 - **HTML / CSS / JavaScript** – Modern responsive design  
 - **Chart.js** – Data visualizations for analytics  
 - **Font Awesome** – Icons  
 
 ---
 
-## ⚡ Installation
+##  Installation
 
-### 🧱 Prerequisites
+###  Prerequisites
 - Python 3.8+  
 - PostgreSQL database  
 - Tesseract OCR (for image-based PDF parsing)  
 
 ---
 
-### ⚙️ Setup Steps
+###  Setup Steps
 
-#### 1️⃣ Clone or navigate to the project directory
+#### Clone or navigate to the project directory
 ```bash
 cd jobrec
-````
+```
 
 #### 2️⃣ Install Python dependencies
 
@@ -266,3 +266,4 @@ For issues or questions, please check the code comments or create an issue in th
 
 Would you like me to make the Google Drive database link into a **GitHub-style badge button** (like a blue “Download Database” button) for better visual appeal?
 ```
+
